@@ -31,7 +31,7 @@ Finally the Classic distribution version starts at `1.0`, when a **major version
 
 Update event | Resulting classic version release
 -- | --
-PrestaShop 9.0.0 is released, with fixed list of modules (ex: PS Checkout v4.2.1, PS MBO v8.0.2 and PS EventBus 11.4.16) | 9.0.0-classic)1.0
+PrestaShop 9.0.0 is released, with fixed list of modules (ex: PS Checkout v4.2.1, PS MBO v8.0.2 and PS EventBus 11.4.16) | 9.0.0-classic-1.0
 New version of PS Checkout v4.2.2 | 9.0.0-classic-1.1
 PS MBO v8.1.0 is released | 9.0.0-classic-2.0
 PrestaShop 9.0.1 is released and a new version of PS EventBus 11.4.18 is available | 9.0.1-classic-2.1
