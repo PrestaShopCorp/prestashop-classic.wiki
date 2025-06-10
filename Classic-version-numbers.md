@@ -4,7 +4,7 @@ With the release of PrestaShop 9 we introduce a new versioning convention for Pr
 
 The PrestaShop Classic distribution has its own internal evolution apart from the Core basis and it can evolve even when no release of the core is done. This is why this new versioning logic allows user to understand what version of PrestaShop Core is used as well as the evolution of Classic specific content.
 
-## Our idea is to use a 5 number versioning: `A.B.C-classic-D.E`
+## Our idea is to use a 5 number versioning: `A.B.C-D.E`
 
 - A is the major version of the Core contained in this Classic build
 - B is the minor version of the Core contained in this Classic build
@@ -12,7 +12,7 @@ The PrestaShop Classic distribution has its own internal evolution apart from th
 - D is the major version of the Classic distribution
 - E is the minor version of the Classic distribution
 
-Note: The stability of the version is appended at the end of A.B.C-classic-D.E (ex: `9.0.0-classic-1.0-beta.2`, `9.0.0-classic-1.0-rc.1`...)
+Note: The stability of the version is appended at the end of A.B.C-D.E (ex: `9.0.0-1.0-beta.2`, `9.0.0-1.0-rc.1`...)
 
 ## This version number changes like this
 
@@ -31,12 +31,12 @@ Finally the Classic distribution version starts at `1.0`, when a **major version
 
 Update event | Resulting classic version release
 -- | --
-PrestaShop 9.0.0 is released, with fixed list of modules (ex: PS Checkout v4.2.1, PS MBO v8.0.2 and PS EventBus 11.4.16) | 9.0.0-classic-1.0
-New version of PS Checkout v4.2.2 | 9.0.0-classic-1.1
-PS MBO v8.1.0 is released | 9.0.0-classic-2.0
-PrestaShop 9.0.1 is released and a new version of PS EventBus 11.4.18 is available | 9.0.1-classic-2.1
-PS Checkout v5.0.0 is released | 9.0.1-classic-3.0
-PrestaShop 9.0.2 is released and PS MBO is removed from the classic distribution | 9.0.2-classic-4.0
-PrestaShop 9.1.0 is released and PS Checkout and Event bus have new versions | 9.1.0-classic-4.1
-PS Checkout v5.0.1 is released | 9.1.0-classic-4.2
-PrestaShop 10.0 is released | 10.0.0-classic-1.0
+PrestaShop 9.0.0 is released, with fixed list of modules (ex: PS Checkout v4.2.1, PS MBO v8.0.2 and PS EventBus 11.4.16) | 9.0.0-1.0
+New version of PS Checkout v4.2.2 | 9.0.0-1.1
+PS MBO v8.1.0 is released | 9.0.0-2.0
+PrestaShop 9.0.1 is released and a new version of PS EventBus 11.4.18 is available | 9.0.1-2.1
+PS Checkout v5.0.0 is released | 9.0.1-3.0
+PrestaShop 9.0.2 is released and PS MBO is removed from the classic distribution | 9.0.2-4.0
+PrestaShop 9.1.0 is released and PS Checkout and Event bus have new versions | 9.1.0-4.1
+PS Checkout v5.0.1 is released | 9.1.0-4.2
+PrestaShop 10.0 is released | 10.0.0-1.0
